@@ -45,7 +45,6 @@ export function newGame(pairIndex) {
     revealed: [[false, false, false, false, false], [false, false, false, false, false]],
     over: false,
     won: false,
-    startedAt: 0,
   };
 }
 

@@ -6,7 +6,6 @@ import { newGame, submitGuess, useHint } from "./engine.js";
 
 function midGame() {
   const state = newGame(0); // APPLE / GRAPE
-  state.startedAt = 1;
   submitGuess(state, "ALERT");
   submitGuess(state, "PLANT");
   submitGuess(state, "GRAPE");
